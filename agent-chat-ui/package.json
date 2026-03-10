@@ -1,13 +1,13 @@
 {
-  "name": "agent-chat-ui",
-  "readme": "https://github.com/langchain-ai/agent-chat-ui/blob/main/README.md",
-  "homepage": "https://agentchat.vercel.app",
+  "name": "medical-multi-agent-copilot-ui",
+  "readme": "README.md",
+  "homepage": "https://github.com/wzm110/Medical-Multi-Agent-Co-Pilot",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/langchain-ai/agent-chat-ui.git"
+    "url": "git+https://github.com/wzm110/Medical-Multi-Agent-Co-Pilot.git"
   },
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "next dev",
